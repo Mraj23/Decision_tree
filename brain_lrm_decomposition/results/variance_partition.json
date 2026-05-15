@@ -1,0 +1,52 @@
+{
+  "visual": {
+    "full_families": 0.06949255118767421,
+    "unique_spatial": 0.00012071927388509114,
+    "unique_object": 0.030932956685622532,
+    "unique_rule": 0.0,
+    "unique_value": 0.0,
+    "unique_policy": 0.0,
+    "full_lrm": 0.22597645471493405,
+    "lrm_residual": 0.15648390352725983
+  },
+  "parietal": {
+    "full_families": 0.09344968448082606,
+    "unique_spatial": 0.0,
+    "unique_object": 0.028204549724857014,
+    "unique_rule": 0.0,
+    "unique_value": 0.0,
+    "unique_policy": 0.03997727421422799,
+    "full_lrm": 0.3336852490901947,
+    "lrm_residual": 0.24023556460936865
+  },
+  "motor": {
+    "full_families": 0.12238575890660286,
+    "unique_spatial": 0.0,
+    "unique_object": 0.0,
+    "unique_rule": 0.0,
+    "unique_value": 0.00010155141353607178,
+    "unique_policy": 0.12147686752723531,
+    "full_lrm": 0.5160272320111593,
+    "lrm_residual": 0.3936414731045565
+  },
+  "striatum": {
+    "full_families": 0.04400068831940492,
+    "unique_spatial": 0.0,
+    "unique_object": 0.0,
+    "unique_rule": 1.6002605358759563e-05,
+    "unique_value": 0.038931268112113074,
+    "unique_policy": 0.014469621703028679,
+    "full_lrm": 0.46102232734362286,
+    "lrm_residual": 0.4170216390242179
+  },
+  "frontal": {
+    "full_families": 0.08481055622299513,
+    "unique_spatial": 0.0,
+    "unique_object": 0.000842250883579254,
+    "unique_rule": 0.07877018488943577,
+    "unique_value": 0.0047566381593545275,
+    "unique_policy": 0.002570164700349172,
+    "full_lrm": 0.4546462992827098,
+    "lrm_residual": 0.3698357430597146
+  }
+}

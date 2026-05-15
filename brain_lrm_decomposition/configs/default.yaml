@@ -1,0 +1,36 @@
+seed: 0
+
+synthetic:
+  n_participants: 6
+  n_timesteps_per_run: 400
+  n_runs: 4
+  grid_size: 10
+  n_object_types: 5
+  n_actions: 5
+  n_rules: 6
+  lrm_hidden_dim: 256
+  lrm_n_layers_sampled: 8
+  fmri_noise: 0.6
+  # how strongly each feature family drives each ROI in the simulator
+  driver_strengths:
+    visual:    {spatial: 0.9, object: 0.4, rule: 0.0, value: 0.0, policy: 0.0}
+    parietal:  {spatial: 0.6, object: 0.4, rule: 0.1, value: 0.1, policy: 0.4}
+    motor:     {spatial: 0.0, object: 0.0, rule: 0.0, value: 0.2, policy: 0.9}
+    striatum:  {spatial: 0.0, object: 0.0, rule: 0.1, value: 0.8, policy: 0.3}
+    frontal:   {spatial: 0.2, object: 0.2, rule: 0.8, value: 0.3, policy: 0.2}
+
+features:
+  families: [spatial, object, rule, value, policy]
+
+probes:
+  type: ridge
+  alpha: 1.0
+  layer_stride: 4
+
+encoding:
+  alpha_grid: [0.1, 1.0, 10.0, 100.0, 1000.0]
+  n_folds: 5
+  nuisance: [button_press, game_id, level_id, time]
+
+output:
+  results_dir: results
